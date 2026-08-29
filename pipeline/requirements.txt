@@ -1,0 +1,9 @@
+dlt[duckdb]
+duckdb
+pandas
+requests
+anthropic
+statsmodels
+torch
+transformers
+accelerate
