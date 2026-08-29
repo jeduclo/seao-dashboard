@@ -1,0 +1,7 @@
+pipeline/venv/
+pipeline/__pycache__/
+pipeline/.env
+pipeline/data/*.duckdb
+dashboard/node_modules/
+dashboard/.next/
+.DS_Store
