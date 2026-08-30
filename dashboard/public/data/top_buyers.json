@@ -1,0 +1,122 @@
+[
+  {
+    "buyer": "Société québécoise des infrastructures",
+    "contract_count": 8577,
+    "total_value_cad": 25355312642700.56,
+    "avg_value_cad": 20075385.8
+  },
+  {
+    "buyer": "SQI-Bureau de projet CHU de Québec",
+    "contract_count": 301,
+    "total_value_cad": 13808183174721.84,
+    "avg_value_cad": 360132052.96
+  },
+  {
+    "buyer": "SQI-​Direction générale du bureau des projets hospitaliers de Québec-centre",
+    "contract_count": 22,
+    "total_value_cad": 4772115914861.96,
+    "avg_value_cad": 442928895.01
+  },
+  {
+    "buyer": "Université McGill",
+    "contract_count": 3536,
+    "total_value_cad": 3575477253995.45,
+    "avg_value_cad": 20881503.82
+  },
+  {
+    "buyer": "SQI-Direction Gestion de projets Ouest du Québec",
+    "contract_count": 636,
+    "total_value_cad": 3160833005252.96,
+    "avg_value_cad": 38401100.77
+  },
+  {
+    "buyer": "Centre d'acquisitions gouvernementales",
+    "contract_count": 1545,
+    "total_value_cad": 3124865427602.71,
+    "avg_value_cad": 10507457.85
+  },
+  {
+    "buyer": "SQI-Direction Gestion de projets Ouest 1 (SQI-Gestion de projets Montréal- SSS)",
+    "contract_count": 258,
+    "total_value_cad": 1785042763789.49,
+    "avg_value_cad": 59278144.45
+  },
+  {
+    "buyer": "École de technologie supérieure",
+    "contract_count": 1489,
+    "total_value_cad": 1075325190222.29,
+    "avg_value_cad": 16097682.49
+  },
+  {
+    "buyer": "Université de Montréal - Direction des immeubles",
+    "contract_count": 1018,
+    "total_value_cad": 964794814167.38,
+    "avg_value_cad": 9363667.21
+  },
+  {
+    "buyer": "SQI-Direction Gestion de projets Ouest SSS",
+    "contract_count": 122,
+    "total_value_cad": 935520965581.17,
+    "avg_value_cad": 53873939.85
+  },
+  {
+    "buyer": "Ministère des Transports et de la Mobilité durable (Direction générale de la gestion contractuelle)",
+    "contract_count": 4361,
+    "total_value_cad": 917988648711.75,
+    "avg_value_cad": 16215442.82
+  },
+  {
+    "buyer": "Université de Montréal - DPMI",
+    "contract_count": 108,
+    "total_value_cad": 699537330215.1,
+    "avg_value_cad": 50330047.5
+  },
+  {
+    "buyer": "Ministère des Transports et de la Mobilité durable (Direction de l'administration des appels d'offres publics)",
+    "contract_count": 8721,
+    "total_value_cad": 598523372729.2,
+    "avg_value_cad": 4231103.03
+  },
+  {
+    "buyer": "Ministère des Transports et de la mobilité durable (Direction de l'administration des appels d'offres publics)",
+    "contract_count": 8188,
+    "total_value_cad": 392757841587.8,
+    "avg_value_cad": 3556429.44
+  },
+  {
+    "buyer": "Centre de services scolaire de Montréal / BDA",
+    "contract_count": 2716,
+    "total_value_cad": 365695698715.8,
+    "avg_value_cad": 4363233.61
+  },
+  {
+    "buyer": "Centre intégré de santé et de services sociaux (CISSS) des Laurentides",
+    "contract_count": 2233,
+    "total_value_cad": 317822371694.72,
+    "avg_value_cad": 2937903.23
+  },
+  {
+    "buyer": "Ville de Montréal",
+    "contract_count": 11408,
+    "total_value_cad": 284306921532.94,
+    "avg_value_cad": 1977402.12
+  },
+  {
+    "buyer": "SQI-Direction Gestion de projets Est 2 (SQI-Gestion de projets Québec SSS)",
+    "contract_count": 422,
+    "total_value_cad": 267725674364.98,
+    "avg_value_cad": 4940499.62
+  },
+  {
+    "buyer": "Hydro-Québec.",
+    "contract_count": 1028,
+    "total_value_cad": 234279861463.0,
+    "avg_value_cad": 3647230.66
+  },
+  {
+    "buyer": "Société de transport de Montréal",
+    "contract_count": 5785,
+    "total_value_cad": 230236143480.22,
+    "avg_value_cad": 3430727.81
+  }
+]

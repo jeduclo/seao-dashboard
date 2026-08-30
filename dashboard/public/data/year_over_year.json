@@ -1,0 +1,176 @@
+[
+  {
+    "year": 1,
+    "award_count": 2,
+    "total_value_cad": 366397.95,
+    "avg_value_cad": 183198.98
+  },
+  {
+    "year": 1988,
+    "award_count": 3,
+    "total_value_cad": 15398095.92,
+    "avg_value_cad": 5132698.64
+  },
+  {
+    "year": 1998,
+    "award_count": 3,
+    "total_value_cad": 18794630.1,
+    "avg_value_cad": 6264876.7
+  },
+  {
+    "year": 2001,
+    "award_count": 3,
+    "total_value_cad": 524967.39,
+    "avg_value_cad": 174989.13
+  },
+  {
+    "year": 2002,
+    "award_count": 7,
+    "total_value_cad": 46378846.86,
+    "avg_value_cad": 6625549.55
+  },
+  {
+    "year": 2003,
+    "award_count": 1,
+    "total_value_cad": 4639620.74,
+    "avg_value_cad": 4639620.74
+  },
+  {
+    "year": 2004,
+    "award_count": 2,
+    "total_value_cad": 922066.28,
+    "avg_value_cad": 461033.14
+  },
+  {
+    "year": 2005,
+    "award_count": 12,
+    "total_value_cad": 34831095.6,
+    "avg_value_cad": 2902591.3
+  },
+  {
+    "year": 2006,
+    "award_count": 23,
+    "total_value_cad": 88864775.26,
+    "avg_value_cad": 4039307.97
+  },
+  {
+    "year": 2007,
+    "award_count": 30,
+    "total_value_cad": 65879816.91,
+    "avg_value_cad": 2439993.22
+  },
+  {
+    "year": 2008,
+    "award_count": 141,
+    "total_value_cad": 46633438.76,
+    "avg_value_cad": 330733.61
+  },
+  {
+    "year": 2009,
+    "award_count": 589,
+    "total_value_cad": 359256245.31,
+    "avg_value_cad": 641529.01
+  },
+  {
+    "year": 2010,
+    "award_count": 486,
+    "total_value_cad": 359375776.28,
+    "avg_value_cad": 751832.17
+  },
+  {
+    "year": 2011,
+    "award_count": 1129,
+    "total_value_cad": 1038137379.59,
+    "avg_value_cad": 925256.13
+  },
+  {
+    "year": 2012,
+    "award_count": 1317,
+    "total_value_cad": 1280367454.07,
+    "avg_value_cad": 985656.24
+  },
+  {
+    "year": 2013,
+    "award_count": 2022,
+    "total_value_cad": 3820750406.55,
+    "avg_value_cad": 1897095.53
+  },
+  {
+    "year": 2014,
+    "award_count": 2410,
+    "total_value_cad": 1988073012.67,
+    "avg_value_cad": 840622.84
+  },
+  {
+    "year": 2015,
+    "award_count": 3198,
+    "total_value_cad": 4837568255.71,
+    "avg_value_cad": 1515054.26
+  },
+  {
+    "year": 2016,
+    "award_count": 4152,
+    "total_value_cad": 3785264859.81,
+    "avg_value_cad": 914536.09
+  },
+  {
+    "year": 2017,
+    "award_count": 6674,
+    "total_value_cad": 21360840056.06,
+    "avg_value_cad": 3217963.25
+  },
+  {
+    "year": 2018,
+    "award_count": 11851,
+    "total_value_cad": 14596726572.43,
+    "avg_value_cad": 1236172.64
+  },
+  {
+    "year": 2019,
+    "award_count": 24228,
+    "total_value_cad": 41850967387.63,
+    "avg_value_cad": 1738935.78
+  },
+  {
+    "year": 2020,
+    "award_count": 42978,
+    "total_value_cad": 48959493170.16,
+    "avg_value_cad": 1146807.2
+  },
+  {
+    "year": 2021,
+    "award_count": 101713,
+    "total_value_cad": 101310341399.44,
+    "avg_value_cad": 1005501.82
+  },
+  {
+    "year": 2022,
+    "award_count": 114351,
+    "total_value_cad": 94639979057.98,
+    "avg_value_cad": 836315.57
+  },
+  {
+    "year": 2023,
+    "award_count": 143408,
+    "total_value_cad": 124813674947.27,
+    "avg_value_cad": 878858.14
+  },
+  {
+    "year": 2024,
+    "award_count": 172206,
+    "total_value_cad": 128337415688.39,
+    "avg_value_cad": 751139.35
+  },
+  {
+    "year": 2025,
+    "award_count": 124191,
+    "total_value_cad": 87686217166.93,
+    "avg_value_cad": 724218.61
+  },
+  {
+    "year": 2026,
+    "award_count": 57380,
+    "total_value_cad": 261555559063.7,
+    "avg_value_cad": 4754345.42
+  }
+]
