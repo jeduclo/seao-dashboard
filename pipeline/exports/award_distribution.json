@@ -1,0 +1,37 @@
+[
+  {
+    "bucket": "< $10K",
+    "count": 36686,
+    "total_value": 87237923.66
+  },
+  {
+    "bucket": "$10K–$50K",
+    "count": 258497,
+    "total_value": 8619079093.7
+  },
+  {
+    "bucket": "$50K–$100K",
+    "count": 174975,
+    "total_value": 12587520331.98
+  },
+  {
+    "bucket": "$100K–$500K",
+    "count": 190562,
+    "total_value": 43461636472.14
+  },
+  {
+    "bucket": "$500K–$1M",
+    "count": 53123,
+    "total_value": 37829224331.78
+  },
+  {
+    "bucket": "$1M–$5M",
+    "count": 67877,
+    "total_value": 153700224121.71
+  },
+  {
+    "bucket": "> $5M",
+    "count": 22107,
+    "total_value": 687064869963.71
+  }
+]

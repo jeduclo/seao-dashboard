@@ -1,0 +1,302 @@
+[
+  {
+    "region": "QC",
+    "city": "Montréal",
+    "supplier_count": 17708,
+    "contract_count": 77810
+  },
+  {
+    "region": "QC",
+    "city": "Québec",
+    "supplier_count": 8664,
+    "contract_count": 41787
+  },
+  {
+    "region": "QC",
+    "city": "Unknown",
+    "supplier_count": 12709,
+    "contract_count": 20477
+  },
+  {
+    "region": "QC",
+    "city": "Laval",
+    "supplier_count": 4027,
+    "contract_count": 17541
+  },
+  {
+    "region": "ON",
+    "city": "Unknown",
+    "supplier_count": 3529,
+    "contract_count": 12901
+  },
+  {
+    "region": "QC",
+    "city": "Longueuil",
+    "supplier_count": 1589,
+    "contract_count": 7204
+  },
+  {
+    "region": "QC",
+    "city": "Lévis",
+    "supplier_count": 1568,
+    "contract_count": 6431
+  },
+  {
+    "region": "QC",
+    "city": "Sherbrooke",
+    "supplier_count": 1792,
+    "contract_count": 6305
+  },
+  {
+    "region": "QC",
+    "city": "Trois-Rivières",
+    "supplier_count": 1386,
+    "contract_count": 6013
+  },
+  {
+    "region": "QC",
+    "city": "Gatineau",
+    "supplier_count": 1469,
+    "contract_count": 5017
+  },
+  {
+    "region": "ON",
+    "city": "Mississauga",
+    "supplier_count": 744,
+    "contract_count": 4770
+  },
+  {
+    "region": "QC",
+    "city": "Terrebonne",
+    "supplier_count": 1013,
+    "contract_count": 4420
+  },
+  {
+    "region": "QC",
+    "city": "Repentigny",
+    "supplier_count": 669,
+    "contract_count": 3423
+  },
+  {
+    "region": "QC",
+    "city": "Rimouski",
+    "supplier_count": 700,
+    "contract_count": 3192
+  },
+  {
+    "region": "QC",
+    "city": "Drummondville",
+    "supplier_count": 666,
+    "contract_count": 3139
+  },
+  {
+    "region": "QC",
+    "city": "Brossard",
+    "supplier_count": 693,
+    "contract_count": 3017
+  },
+  {
+    "region": "QC",
+    "city": "Mirabel",
+    "supplier_count": 633,
+    "contract_count": 2979
+  },
+  {
+    "region": "QC",
+    "city": "Chicoutimi",
+    "supplier_count": 773,
+    "contract_count": 2795
+  },
+  {
+    "region": "QC",
+    "city": "Saint-Jean-sur-Richelieu",
+    "supplier_count": 635,
+    "contract_count": 2768
+  },
+  {
+    "region": "QC",
+    "city": "Boucherville",
+    "supplier_count": 667,
+    "contract_count": 2647
+  },
+  {
+    "region": "QC",
+    "city": "Victoriaville",
+    "supplier_count": 503,
+    "contract_count": 2511
+  },
+  {
+    "region": "QC",
+    "city": "Salaberry-de-Valleyfield",
+    "supplier_count": 469,
+    "contract_count": 2507
+  },
+  {
+    "region": "QC",
+    "city": "Thetford Mines",
+    "supplier_count": 370,
+    "contract_count": 2258
+  },
+  {
+    "region": "ON",
+    "city": "Toronto",
+    "supplier_count": 843,
+    "contract_count": 2199
+  },
+  {
+    "region": "QC",
+    "city": "Saint-Jérôme",
+    "supplier_count": 625,
+    "contract_count": 2097
+  },
+  {
+    "region": "QC",
+    "city": "Saint-Hyacinthe",
+    "supplier_count": 512,
+    "contract_count": 2097
+  },
+  {
+    "region": "QC",
+    "city": "Joliette",
+    "supplier_count": 444,
+    "contract_count": 2040
+  },
+  {
+    "region": "QC",
+    "city": "Rouyn-Noranda",
+    "supplier_count": 578,
+    "contract_count": 2022
+  },
+  {
+    "region": "QC",
+    "city": "Saint-Eustache",
+    "supplier_count": 407,
+    "contract_count": 1990
+  },
+  {
+    "region": "QC",
+    "city": "Dorval",
+    "supplier_count": 366,
+    "contract_count": 1922
+  },
+  {
+    "region": "QC",
+    "city": "Saint-Augustin-de-Desmaures",
+    "supplier_count": 342,
+    "contract_count": 1902
+  },
+  {
+    "region": "QC",
+    "city": "Granby",
+    "supplier_count": 530,
+    "contract_count": 1900
+  },
+  {
+    "region": "QC",
+    "city": "Blainville",
+    "supplier_count": 516,
+    "contract_count": 1842
+  },
+  {
+    "region": "QC",
+    "city": "Pointe-Claire",
+    "supplier_count": 354,
+    "contract_count": 1830
+  },
+  {
+    "region": "QC",
+    "city": "Boisbriand",
+    "supplier_count": 443,
+    "contract_count": 1756
+  },
+  {
+    "region": "QC",
+    "city": "Saint-Hubert",
+    "supplier_count": 471,
+    "contract_count": 1698
+  },
+  {
+    "region": "QC",
+    "city": "Shawinigan",
+    "supplier_count": 451,
+    "contract_count": 1686
+  },
+  {
+    "region": "QC",
+    "city": "Varennes",
+    "supplier_count": 277,
+    "contract_count": 1653
+  },
+  {
+    "region": "QC",
+    "city": "Saguenay",
+    "supplier_count": 545,
+    "contract_count": 1608
+  },
+  {
+    "region": "QC",
+    "city": "Saint-Georges",
+    "supplier_count": 373,
+    "contract_count": 1447
+  },
+  {
+    "region": "QC",
+    "city": "Rivière-du-Loup",
+    "supplier_count": 374,
+    "contract_count": 1410
+  },
+  {
+    "region": "QC",
+    "city": "Baie-Comeau",
+    "supplier_count": 408,
+    "contract_count": 1391
+  },
+  {
+    "region": "QC",
+    "city": "Vaudreuil-Dorion",
+    "supplier_count": 342,
+    "contract_count": 1376
+  },
+  {
+    "region": "QC",
+    "city": "Alma",
+    "supplier_count": 323,
+    "contract_count": 1328
+  },
+  {
+    "region": "ON",
+    "city": "Markham",
+    "supplier_count": 225,
+    "contract_count": 1307
+  },
+  {
+    "region": "QC",
+    "city": "Val-d'Or",
+    "supplier_count": 377,
+    "contract_count": 1304
+  },
+  {
+    "region": "QC",
+    "city": "Jonquière",
+    "supplier_count": 386,
+    "contract_count": 1254
+  },
+  {
+    "region": "QC",
+    "city": "Sainte-Julie",
+    "supplier_count": 255,
+    "contract_count": 1165
+  },
+  {
+    "region": "QC",
+    "city": "Montréal-Est",
+    "supplier_count": 244,
+    "contract_count": 1144
+  },
+  {
+    "region": "ON",
+    "city": "Ottawa",
+    "supplier_count": 401,
+    "contract_count": 1085
+  }
+]

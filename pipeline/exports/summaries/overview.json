@@ -1,0 +1,43 @@
+{
+  "headline": "Québec procurement surges in 2026 despite falling contract volumes, with a declining 12-month outlook.",
+  "summary": "Québec's government procurement system recorded 401,718 contracts awarded across 2,215 buying entities and 92,513 suppliers between May 2004 and July 2026, representing a cumulative portfolio of extraordinary scale. The average contract value of $6.66M reflects a market dominated by high-value awards alongside a large volume of smaller transactions.\n\nYear-over-year trends reveal a notable paradox: while contract counts have declined sharply from 172,206 in 2024 to 57,380 through mid-2026, average contract values have surged dramatically — from $751K in 2024 to $4.75M in 2026. This suggests procurement activity is consolidating into fewer but significantly larger awards, possibly reflecting major infrastructure or multi-year service contracts driving the 2026 total value to $261.6B on a partial-year basis.\n\nThe 12-month forecast signals a cooling period ahead, projecting a median total of $93.6B — a 16.9% decline from recent levels. Next month's forecast stands at $8.74B (P10: $7.43B, P90: $9.93B), indicating moderate confidence in near-term volume but a clear downward trend. Analysts should watch whether the high-value contract concentration seen in 2026 represents a structural shift or a temporary spike that will normalize as the forecast suggests.",
+  "key_metrics": [
+    {
+      "label": "Total Contracts Awarded",
+      "value": "401,718",
+      "insight": "Spanning over 20 years and 2,215 buyers, this reflects a broad and mature procurement ecosystem."
+    },
+    {
+      "label": "Total Value Awarded",
+      "value": "$377.1T CAD",
+      "insight": "The cumulative figure is heavily influenced by large multi-year or high-value contracts skewing the aggregate."
+    },
+    {
+      "label": "Average Contract Value",
+      "value": "$6.66M CAD",
+      "insight": "The mean award value indicates the portfolio is weighted toward substantial contracts rather than routine small purchases."
+    },
+    {
+      "label": "2026 Avg. Contract Value (YTD)",
+      "value": "$4.75M CAD",
+      "insight": "A 532% jump from 2024's $751K average signals a sharp consolidation toward fewer, larger awards in 2026."
+    },
+    {
+      "label": "12-Month Forecast (P50)",
+      "value": "$93.6B CAD",
+      "insight": "The median forecast represents a 16.9% contraction, suggesting procurement volume is expected to moderate significantly."
+    },
+    {
+      "label": "Next Month Forecast",
+      "value": "$8.74B CAD",
+      "insight": "The forecast range of $7.43B–$9.93B reflects moderate uncertainty, consistent with typical seasonal procurement variability."
+    },
+    {
+      "label": "Active Suppliers",
+      "value": "92,513",
+      "insight": "A large supplier base relative to buyer count suggests competitive market conditions across most procurement categories."
+    }
+  ],
+  "watch_this": "Monitor whether September 2026 contract values sustain the 2026 high-value trend or revert toward the forecast's downward trajectory, as this will confirm whether consolidation is structural or anomalous.",
+  "generated_at": "2026-08-30T02:17:08.771578"
+}

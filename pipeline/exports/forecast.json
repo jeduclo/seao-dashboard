@@ -1,0 +1,642 @@
+{
+  "model": "amazon/chronos-t5-small",
+  "generated_at": "2026-08-30T01:48:58.653637",
+  "forecast_horizon": 12,
+  "series_length": 66,
+  "summary": {
+    "next_month_forecast": 8740402176.0,
+    "next_month_p10": 7426056704.0,
+    "next_month_p90": 9929892864.0,
+    "12month_total_p50": 93647192576.0,
+    "12month_total_p10": 73708565504.0,
+    "12month_total_p90": 113907888640.0,
+    "trend": "down",
+    "pct_change_12m": -16.9
+  },
+  "series": [
+    {
+      "month": "2021-01-01",
+      "actual": 8807747480.22,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2021-02-01",
+      "actual": 6478715727.41,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2021-03-01",
+      "actual": 6264935957.74,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2021-04-01",
+      "actual": 13261138631.16,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2021-05-01",
+      "actual": 6495989628.93,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2021-06-01",
+      "actual": 10178994293.78,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2021-07-01",
+      "actual": 9346155659.55,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2021-08-01",
+      "actual": 5304596703.19,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2021-09-01",
+      "actual": 7615038900.92,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2021-10-01",
+      "actual": 7916843282.95,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2021-11-01",
+      "actual": 5712723606.95,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2021-12-01",
+      "actual": 13927461526.65,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2022-01-01",
+      "actual": 5187363185.67,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2022-02-01",
+      "actual": 5218132825.62,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2022-03-01",
+      "actual": 7930219601.47,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2022-04-01",
+      "actual": 8991141396.01,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2022-05-01",
+      "actual": 10023930101.83,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2022-06-01",
+      "actual": 8455577448.89,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2022-07-01",
+      "actual": 6857926568.45,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2022-08-01",
+      "actual": 8016100555.97,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2022-09-01",
+      "actual": 13770231186.01,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2022-10-01",
+      "actual": 7013432270.41,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2022-11-01",
+      "actual": 8299931498.61,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2022-12-01",
+      "actual": 4875992419.05,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2023-01-01",
+      "actual": 3912970988.14,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2023-02-01",
+      "actual": 5898025826.66,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2023-03-01",
+      "actual": 11893645476.13,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2023-04-01",
+      "actual": 14686792038.23,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2023-05-01",
+      "actual": 10188375919.33,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2023-06-01",
+      "actual": 14199724539.31,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2023-07-01",
+      "actual": 9925769925.52,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2023-08-01",
+      "actual": 6586456589.31,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2023-09-01",
+      "actual": 8427865012.62,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2023-10-01",
+      "actual": 8636043305.75,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2023-11-01",
+      "actual": 16289467146.64,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2023-12-01",
+      "actual": 14168538179.64,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2024-01-01",
+      "actual": 7234447130.57,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2024-02-01",
+      "actual": 10817177089.68,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2024-03-01",
+      "actual": 10867404013.41,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2024-04-01",
+      "actual": 18903599904.48,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2024-05-01",
+      "actual": 12408042294.23,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2024-06-01",
+      "actual": 12186818271.28,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2024-07-01",
+      "actual": 12393519676.64,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2024-08-01",
+      "actual": 8596418836.29,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2024-09-01",
+      "actual": 8613933498.88,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2024-10-01",
+      "actual": 13259652110.36,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2024-11-01",
+      "actual": 6296971783.8,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2024-12-01",
+      "actual": 6759431078.77,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2025-01-01",
+      "actual": 8789258291.26,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2025-02-01",
+      "actual": 8102153265.8,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2025-03-01",
+      "actual": 13152639861.47,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2025-04-01",
+      "actual": 10536279987.04,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2025-05-01",
+      "actual": 11530240737.73,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2025-06-01",
+      "actual": 9046012451.53,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2025-07-01",
+      "actual": 6572027283.52,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2025-08-01",
+      "actual": 4563929406.98,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2025-09-01",
+      "actual": 3956322755.45,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2025-10-01",
+      "actual": 2455284994.13,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2025-11-01",
+      "actual": 3445833533.92,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2025-12-01",
+      "actual": 5536234598.1,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2026-01-01",
+      "actual": 5087853395.15,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2026-02-01",
+      "actual": 8618099352.15,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2026-03-01",
+      "actual": 10758771634.75,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2026-04-01",
+      "actual": 12126516222.11,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2026-05-01",
+      "actual": 8818726137.09,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2026-06-01",
+      "actual": 9416183986.95,
+      "forecast": null,
+      "p10": null,
+      "p90": null,
+      "is_forecast": false
+    },
+    {
+      "month": "2026-07-01",
+      "actual": null,
+      "forecast": 8740402176.0,
+      "p10": 7426056704.0,
+      "p90": 9929892864.0,
+      "is_forecast": true
+    },
+    {
+      "month": "2026-08-01",
+      "actual": null,
+      "forecast": 8214663680.0,
+      "p10": 6900318208.0,
+      "p90": 9529018368.0,
+      "is_forecast": true
+    },
+    {
+      "month": "2026-09-01",
+      "actual": null,
+      "forecast": 7820360192.0,
+      "p10": 6374580224.0,
+      "p90": 9272720384.0,
+      "is_forecast": true
+    },
+    {
+      "month": "2026-10-01",
+      "actual": null,
+      "forecast": 7294622208.0,
+      "p10": 5783129088.0,
+      "p90": 8871844864.0,
+      "is_forecast": true
+    },
+    {
+      "month": "2026-11-01",
+      "actual": null,
+      "forecast": 6966040064.0,
+      "p10": 5323103744.0,
+      "p90": 8549826048.0,
+      "is_forecast": true
+    },
+    {
+      "month": "2026-12-01",
+      "actual": null,
+      "forecast": 6966040064.0,
+      "p10": 5191669248.0,
+      "p90": 8411820032.0,
+      "is_forecast": true
+    },
+    {
+      "month": "2027-01-01",
+      "actual": null,
+      "forecast": 7163187712.0,
+      "p10": 5513687552.0,
+      "p90": 8740402176.0,
+      "is_forecast": true
+    },
+    {
+      "month": "2027-02-01",
+      "actual": null,
+      "forecast": 7491778048.0,
+      "p10": 5980276224.0,
+      "p90": 9529018368.0,
+      "is_forecast": true
+    },
+    {
+      "month": "2027-03-01",
+      "actual": null,
+      "forecast": 8214663680.0,
+      "p10": 6308867072.0,
+      "p90": 10251904000.0,
+      "is_forecast": true
+    },
+    {
+      "month": "2027-04-01",
+      "actual": null,
+      "forecast": 8543254528.0,
+      "p10": 6506014720.0,
+      "p90": 10711928832.0,
+      "is_forecast": true
+    },
+    {
+      "month": "2027-05-01",
+      "actual": null,
+      "forecast": 8411820032.0,
+      "p10": 6374580224.0,
+      "p90": 10449059840.0,
+      "is_forecast": true
+    },
+    {
+      "month": "2027-06-01",
+      "actual": null,
+      "forecast": 7820360192.0,
+      "p10": 6026282496.0,
+      "p90": 9660452864.0,
+      "is_forecast": true
+    }
+  ]
+}
